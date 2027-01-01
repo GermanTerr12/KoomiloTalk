@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Free printable communication boards for kids | Koomilo Talk</title>
+  <meta name="description" content="Seven free picture boards to print for children who don't speak or find it hard: core words, food, feelings, activities, people, keyring cards and First / Then. English and Spanish.">
+  <meta name="theme-color" content="#e8f5f3">
+  <meta property="og:title" content="Free printable communication boards for kids">
+  <meta property="og:description" content="Seven free picture boards to print for children who don't speak or find it hard: core words, food, feelings, activities, people, keyring cards and First / Then. English and Spanish.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23cfeae6'/%3E%3Ccircle cx='14' cy='20' r='11' fill='%23b9c4c9'/%3E%3Ccircle cx='50' cy='20' r='11' fill='%23b9c4c9'/%3E%3Ccircle cx='32' cy='36' r='20' fill='%23cdd6da'/%3E%3Cellipse cx='32' cy='38' rx='6' ry='4.5' fill='%23456068'/%3E%3C/svg%3E">
+
+  <link rel="canonical" href="https://germanterr12.github.io/KoomiloTalk/free-communication-boards.html">
+  <link rel="alternate" hreflang="en" href="https://germanterr12.github.io/KoomiloTalk/free-communication-boards.html">
+  <link rel="alternate" hreflang="es" href="https://germanterr12.github.io/KoomiloTalk/tableros-de-comunicacion.html">
+  <link rel="alternate" hreflang="x-default" href="https://germanterr12.github.io/KoomiloTalk/free-communication-boards.html">
+  <meta property="og:image" content="https://germanterr12.github.io/KoomiloTalk/board-en-1.png">
+  <style>
+    :root {
+      --bg: #f5fbfa;
+      --bg-soft: #e8f5f3;
+      --card: #ffffff;
+      --teal: #2a9d8f;
+      --teal-deep: #1d7a6f;
+      --teal-pale: #d3ece8;
+      --ink: #26403f;
+      --ink-soft: #4d6665;
+      --sand: #fdf6ec;
+      --line: #cfe4e0;
+      --radius: 24px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: auto; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Nunito", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    img, svg { max-width: 100%; display: block; }
+
+    a { color: var(--teal-deep); }
+
+    :focus-visible {
+      outline: 3px solid var(--teal-deep);
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: var(--teal-deep);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 999px;
+      z-index: 10;
+    }
+    .skip:focus { left: 8px; }
+
+    .wrap {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Narrower column so long text stays easy to read */
+    .read { max-width: 720px; }
+
+    h1, h2, h3 { line-height: 1.2; margin: 0 0 12px; color: var(--ink); }
+    h1 { font-size: clamp(2.2rem, 8vw, 3.2rem); letter-spacing: -0.5px; }
+    h2 { font-size: clamp(1.35rem, 5vw, 1.6rem); }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 14px; padding-left: 1.3rem; }
+    li { margin-bottom: 6px; }
+
+    /* Header */
+    .hero {
+      background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg) 100%);
+      padding: 28px 0 48px;
+      text-align: center;
+      border-radius: 0 0 48px 48px;
+    }
+
+    .home-link {
+      display: inline-block;
+      background: var(--card);
+      color: var(--teal-deep);
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      padding: 8px 18px;
+      min-height: 44px;
+      line-height: 28px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      margin-bottom: 20px;
+    }
+    .home-link:hover { background: var(--teal-pale); }
+
+    .koala { width: 120px; height: auto; margin: 0 auto 16px; }
+
+    .parent-line { max-width: 32rem; margin: 0 auto; color: var(--ink-soft); }
+
+    /* Summary card */
+    .summary {
+      background: var(--card);
+      border: 2px solid var(--teal-pale);
+      border-radius: 32px;
+      padding: 26px 22px;
+      margin: 36px auto 8px;
+    }
+    .summary h2 { color: var(--teal-deep); }
+
+    /* Page sections */
+    main { padding-bottom: 56px; }
+
+    .faq section {
+      padding: 28px 0 6px;
+      border-bottom: 1px solid var(--line);
+    }
+    .faq section:last-child { border-bottom: 0; }
+
+    .faq h3 { font-size: 1.2rem; }
+
+    .group { margin: 36px 0 0; color: var(--teal-deep); }
+    ol { margin: 0 0 14px; padding-left: 1.5rem; }
+    .quick { list-style: none; padding: 0; margin: 0; }
+    .quick li { margin: 0; }
+    .quick a { display: block; padding: 10px 0; min-height: 44px; font-weight: 700; }
+
+    /* Email button, as on the home page */
+    .btn {
+      display: inline-block;
+      max-width: 100%;
+      background: var(--teal-deep);
+      color: #fff;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 14px 28px;
+      min-height: 52px;
+      overflow-wrap: anywhere;
+    }
+    .btn:hover { background: #17645b; }
+    .btn:focus-visible { outline-color: var(--ink); }
+
+    /* Footer (same as the home page) */
+    footer {
+      background: var(--bg-soft);
+      border-radius: 48px 48px 0 0;
+      padding: 40px 0 48px;
+      text-align: center;
+      color: var(--ink-soft);
+    }
+    footer p { margin-bottom: 8px; }
+
+    /* Wider screens */
+    @media (min-width: 700px) {
+      body { font-size: 1.125rem; }
+      .summary { padding: 32px 36px; }
+      .koala { width: 140px; }
+    }
+
+    /* Calm by design: no animations anywhere. */
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    .boards { list-style: none; margin: 24px 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .boards li { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 16px; }
+    .boards img { width: 100%; height: auto; border-radius: 10px; margin-bottom: 12px; }
+    .boards h3 { font-size: 1.15rem; margin-bottom: 4px; } .boards p { margin: 0; color: var(--ink-soft); font-size: 1rem; }
+    .get { text-align: center; margin: 24px 0 8px; } .get .btn { margin-bottom: 10px; }
+    .fine { font-size: .95rem; color: var(--ink-soft); }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to the boards</a>
+  <header class="hero"><div class="wrap">
+      <a class="home-link" href="index.html">← Koomilo Talk</a>
+      <svg class="koala" viewBox="0 0 240 220" role="img" aria-label="Koomilo, a small fluffy koala, smiling gently">
+        <ellipse cx="120" cy="206" rx="70" ry="9" fill="#cfe4e0"/>
+        <circle cx="48" cy="62" r="40" fill="#b3bfc5"/>
+        <circle cx="48" cy="62" r="24" fill="#f3d9dc"/>
+        <circle cx="192" cy="62" r="40" fill="#b3bfc5"/>
+        <circle cx="192" cy="62" r="24" fill="#f3d9dc"/>
+        <ellipse cx="120" cy="110" rx="80" ry="76" fill="#cdd6da"/>
+        <circle cx="62" cy="128" r="16" fill="#dfe6e9"/>
+        <circle cx="178" cy="128" r="16" fill="#dfe6e9"/>
+        <ellipse cx="120" cy="186" rx="44" ry="20" fill="#dfe6e9"/>
+        <path d="M80 100 Q92 90 104 100" fill="none" stroke="#3b5359" stroke-width="5" stroke-linecap="round"/>
+        <path d="M136 100 Q148 90 160 100" fill="none" stroke="#3b5359" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="82" cy="120" r="9" fill="#f3d0d4" opacity="0.8"/>
+        <circle cx="158" cy="120" r="9" fill="#f3d0d4" opacity="0.8"/>
+        <ellipse cx="120" cy="118" rx="17" ry="12" fill="#3f5a62"/>
+        <ellipse cx="115" cy="114" rx="5" ry="3" fill="#6f8a92"/>
+        <path d="M106 140 Q120 152 134 140" fill="none" stroke="#3b5359" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <h1>Free printable communication boards for kids</h1>
+      <p class="parent-line">Seven picture pages for children who don't speak, or find it hard sometimes. Free, with no sign-up. In English and Spanish.</p>
+      <p class="get"><a class="btn" href="Koomilo-Talk-printable-boards.pdf" download>Download all 7 pages (PDF)</a></p>
+      <p><a href="tableros-de-comunicacion.html" lang="es">Tableros en español</a></p>
+  </div></header>
+  <main id="main"><div class="wrap">
+      <h2>The seven pages</h2>
+      <ul class="boards">
+          <li><img src="board-en-1.png" width="553" height="715" loading="lazy" alt="Printable board: Core words. I want, more, all done, help, yes, no, eat and drink."><h3>Core words</h3><p>I want, more, all done, help, yes, no, eat and drink.</p></li>
+          <li><img src="board-en-2.png" width="553" height="715" loading="lazy" alt="Printable board: Food. Pizza, noodles, toast, rice, cookie, ice cream, water and please."><h3>Food</h3><p>Pizza, noodles, toast, rice, cookie, ice cream, water and please.</p></li>
+          <li><img src="board-en-3.png" width="553" height="715" loading="lazy" alt="Printable board: Feelings. Happy, sad, angry, tired, hurt, sick and too loud."><h3>Feelings</h3><p>Happy, sad, angry, tired, hurt, sick and too loud.</p></li>
+          <li><img src="board-en-4.png" width="553" height="715" loading="lazy" alt="Printable board: Activities. Play, go outside, music, TV, book, draw, bath and break."><h3>Activities</h3><p>Play, go outside, music, TV, book, draw, bath and break.</p></li>
+          <li><img src="board-en-5.png" width="553" height="715" loading="lazy" alt="Printable board: People. I, you, mom, dad, teacher, friend, grandma and family."><h3>People</h3><p>I, you, mom, dad, teacher, friend, grandma and family.</p></li>
+          <li><img src="board-en-6.png" width="553" height="715" loading="lazy" alt="Printable board: Keyring cards. Nine small cards, like help, stop and hurt. Clip them to a backpack."><h3>Keyring cards</h3><p>Nine small cards, like help, stop and hurt. Clip them to a backpack.</p></li>
+          <li><img src="board-en-7.png" width="553" height="715" loading="lazy" alt="Printable board: First / Then. Two boxes and cards to cut out, to show what comes next."><h3>First / Then</h3><p>Two boxes and cards to cut out, to show what comes next.</p></li>
+      </ul>
+      <p class="get"><a class="btn" href="Koomilo-Talk-printable-boards.pdf" download>Download all 7 pages (PDF)</a></p>
+      <div class="faq read"><section><h2>How to start</h2><ol>
+            <li><strong>Print one page first.</strong> Core words is a good one. A tough plastic sleeve or clear tape keeps it clean.</li>
+            <li><strong>Keep it where life happens.</strong> The table, the bathroom door, the car.</li>
+            <li><strong>Point while you talk.</strong> Say "do you want <em>more</em>?" and point to more. You go first. Your child can just watch.</li>
+            <li><strong>Count any way of answering.</strong> A finger, a look or a card in your hand all say something. Answer it like words.</li>
+            <li><strong>Don't test.</strong> The board is for talking, not for a quiz.</li></ol></section>
+        <section><h2>Good to know</h2>
+          <p>On the five talk boards, <strong>stop</strong> and <strong>bathroom</strong> stay on top, in the same place. Words keep the same color and place as in our app, so paper and phone match.</p>
+          <p>A few words are only a start. If your child needs more, a speech therapist can help you choose a bigger board or a talking device. These boards don't replace one.</p></section>
+        <section><h2>For teachers and therapists</h2><p>Print as many as you need for home, school and therapy. Please share this page, so families always get the newest version.</p></section><section><h2>Coming to iPhone</h2><p>Koomilo Talk will say the word out loud when your child taps it. The talk board will be free. <a href="index.html">See the app</a></p></section></div>
+  </div></main>
+  <footer>
+    <div class="wrap">
+      <p><strong>Koomilo Talk</strong> · Talk, signs and calm for kids</p>
+      <p>Contact: <a href="mailto:koomilotalk@gmail.com">koomilotalk@gmail.com</a></p>
+      <p>
+        Instagram: <a href="https://www.instagram.com/koomilotalk" rel="noopener">@koomilotalk</a>
+        <span aria-hidden="true">&nbsp;·&nbsp;</span>
+        TikTok: <a href="https://www.tiktok.com/@koomilo.talk" rel="noopener">@koomilo.talk</a>
+      </p>
+      <p>Koomilo Talk is made by German Castro, California, USA.</p>
+      <p>© 2026–2027 Koomilo Talk <span aria-hidden="true">&nbsp;·&nbsp;</span> <a href="privacy.html">Privacy</a> <span aria-hidden="true">&nbsp;·&nbsp;</span> <a href="terms.html">Terms</a></p>
+    </div>
+  </footer>
+</body>
+</html>
